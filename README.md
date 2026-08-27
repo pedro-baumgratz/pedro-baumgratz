@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, sou o Pedro! 👋
 
-<!--
-**pedro-baumgratz/pedro-baumgratz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cursando **Sistemas de Informação**  
+🚀 Focado em desenvolvimento de software, lógica de programação e automação  
+🎮 Entusiasta de desenvolvimento de jogos, tecnologia e cultura geek/otaku  
+🌏 Estudando novas tecnologias e me preparando para desafios internacionais
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ O que estou praticando & Estudando
+* **Linguagens:** Python, C++, Delphi e SQL
+* **Interesses:** Game Dev, Automação/IoT, Backend, Resolução de Problemas
+* **Ferramentas:** Git, GitHub, VS Code
+
+---
+
+### 👾 Sobre Mim
+* 💡 Apaixonado por aprender coisas novas e transformar lógica em projetos práticos.
+* 🕹️ Nas horas vagas: jogando, assistindo animes e explorando mecânicas de criação de jogos.
